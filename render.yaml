@@ -1,0 +1,12 @@
+# Deploy the repository as a Docker web service. Supply an external persistent
+# PostgreSQL connection string in the Render dashboard; no database is created
+# automatically to avoid accidental billing.
+services:
+  - type: web
+    name: collabdocs
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false

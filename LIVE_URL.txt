@@ -1,0 +1,3 @@
+PENDING — not published. No live product URL was created or verified.
+Local single-server URL: http://127.0.0.1:8000 (requires running the app).
+See README.md for Docker/Render deployment and persistent PostgreSQL setup.

@@ -1,0 +1,4 @@
+Weekly planning notes
+Review release readiness and update the action list.
+Alice will review feedback.
+Bob will validate the next draft.
